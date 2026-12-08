@@ -62,3 +62,9 @@ As licenças copyleft dos novos pacotes são próprias e **não alteram retroati
 O projeto é uma iniciativa aberta à comunidade. Para alegar compatibilidade, identifique a ABI, o backend e os testes efetivamente executados.
 
 > **Próximas versões:** o projeto adotou política de crédito obrigatório e licenças copyleft para novas contribuições próprias, conforme [POLITICA_COPYLEFT.md](POLITICA_COPYLEFT.md). As licenças originais desta Developer Preview 0.1 continuam válidas.
+
+## Apoie o projeto / Support the project
+
+Se este projeto ajudou você, considere uma [contribuição voluntária via Pix](https://phtomas.github.io/livro-ia-fazendo-ia-ou-quase/apoie/index.html) — qualquer valor ou R$ 50,00. O apoio é destinado à pesquisa, documentação e desenvolvimento autoral do TKGA/TKX; não constitui compra de hardware, garantia de entrega ou remuneração por obras de terceiros. O acesso permanece livre, nos termos das licenças aplicáveis, e os créditos e direitos existentes são preservados.
+
+If this project helped you, you can [support the author's own work voluntarily via Pix](https://phtomas.github.io/livro-ia-fazendo-ia-ou-quase/apoie/index.html). Contributions are optional and do not change any existing credits or license terms.
